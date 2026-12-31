@@ -1,0 +1,740 @@
+source,group,feature,silver_lifetime,gold_lifetime,platinum_lifetime,spec,scope
+pricing,Fast billing workflow,quick bill creation,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,item search,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,barcode scan billing,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,quantity entry,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,rate selection,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,tax calculation,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,discount entry,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,customer selection,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,sales saving,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,bill preview,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,bill print,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,bill reprint,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,hold bill,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,recall bill,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,cancel bill,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,edit bill,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,duplicate bill,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,counter sale,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,cash sale,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,credit sale,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,mixed payment,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,invoice note,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,item note,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,salesperson tagging,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,token number,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,daily bill series,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,bill numbering,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,counter closing,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,bill history,yes,yes,yes,003,in scope
+pricing,Fast billing workflow,invoice search,yes,yes,yes,003,in scope
+pricing,Advanced invoice management,A4 invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,A5 invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,3-inch thermal bill,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,catalogue format,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,GST-style invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,retail invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,wholesale invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,estimate invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,quotation invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,proforma invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,delivery invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,return invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,service invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,tax invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,non-tax invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,duplicate invoice,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,customized header,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,customized footer,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,logo printing,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,customer address,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,mobile number printing,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,tax summary,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,payment summary,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,savings display,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,barcode on bill,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,QR on bill,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,terms printing,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,cashier name,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,branch name,yes,yes,yes,006,in scope
+pricing,Advanced invoice management,invoice remarks,yes,yes,yes,006,in scope
+pricing,Counter speed tools,keyboard shortcuts,yes,yes,yes,003,in scope
+pricing,Counter speed tools,scanner input,yes,yes,yes,003,in scope
+pricing,Counter speed tools,quick item button,yes,yes,yes,003,in scope
+pricing,Counter speed tools,favorite item list,yes,yes,yes,003,in scope
+pricing,Counter speed tools,recent item list,yes,yes,yes,003,in scope
+pricing,Counter speed tools,category filter,yes,yes,yes,003,in scope
+pricing,Counter speed tools,brand filter,yes,yes,yes,003,in scope
+pricing,Counter speed tools,image selection,yes,yes,yes,003,in scope
+pricing,Counter speed tools,dual sales panel,yes,yes,yes,003,in scope
+pricing,Counter speed tools,price lock,yes,yes,yes,003,in scope
+pricing,Counter speed tools,quantity lock,yes,yes,yes,003,in scope
+pricing,Counter speed tools,automatic cursor movement,yes,yes,yes,003,in scope
+pricing,Counter speed tools,fast customer creation,yes,yes,yes,003,in scope
+pricing,Counter speed tools,quick cash tender,yes,yes,yes,003,in scope
+pricing,Counter speed tools,exact cash entry,yes,yes,yes,003,in scope
+pricing,Counter speed tools,rounded total,yes,yes,yes,003,in scope
+pricing,Counter speed tools,quick UPI selection,yes,yes,yes,003,in scope
+pricing,Counter speed tools,auto bill print,yes,yes,yes,003,in scope
+pricing,Counter speed tools,silent print,yes,yes,yes,003,in scope
+pricing,Counter speed tools,print confirmation,yes,yes,yes,003,in scope
+pricing,Counter speed tools,pending bill view,yes,yes,yes,003,in scope
+pricing,Counter speed tools,today bill list,yes,yes,yes,003,in scope
+pricing,Counter speed tools,last bill repeat,yes,yes,yes,003,in scope
+pricing,Counter speed tools,item remove shortcut,yes,yes,yes,003,in scope
+pricing,Counter speed tools,line discount shortcut,yes,yes,yes,003,in scope
+pricing,Counter speed tools,bill discount shortcut,yes,yes,yes,003,in scope
+pricing,Counter speed tools,counter mode,yes,yes,yes,003,in scope
+pricing,Counter speed tools,touch-friendly billing,yes,yes,yes,003,in scope
+pricing,Payment handling,cash payment,yes,yes,yes,004,in scope
+pricing,Payment handling,card payment,yes,yes,yes,004,in scope
+pricing,Payment handling,UPI payment,yes,yes,yes,004,in scope
+pricing,Payment handling,wallet payment,yes,yes,yes,004,in scope
+pricing,Payment handling,bank transfer,yes,yes,yes,004,in scope
+pricing,Payment handling,credit payment,yes,yes,yes,004,in scope
+pricing,Payment handling,advance payment,yes,yes,yes,004,in scope
+pricing,Payment handling,split payment,yes,yes,yes,004,in scope
+pricing,Payment handling,partial payment,yes,yes,yes,004,in scope
+pricing,Payment handling,multiple payment mode,yes,yes,yes,004,in scope
+pricing,Payment handling,payment note,yes,yes,yes,004,in scope
+pricing,Payment handling,payment reference number,yes,yes,yes,004,in scope
+pricing,Payment handling,transaction ID entry,yes,yes,yes,004,in scope
+pricing,Payment handling,due balance,yes,yes,yes,004,in scope
+pricing,Payment handling,paid amount,yes,yes,yes,004,in scope
+pricing,Payment handling,tendered amount,yes,yes,yes,004,in scope
+pricing,Payment handling,change return,yes,yes,yes,004,in scope
+pricing,Payment handling,customer credit,yes,yes,yes,004,in scope
+pricing,Payment handling,supplier credit adjustment,yes,yes,yes,004,in scope
+pricing,Payment handling,refund payment,yes,yes,yes,004,in scope
+pricing,Payment handling,sales return payment,yes,yes,yes,004,in scope
+pricing,Payment handling,receipt print,yes,yes,yes,004,in scope
+pricing,Payment handling,payment report,yes,yes,yes,004,in scope
+pricing,Payment handling,cashier-wise collection,yes,yes,yes,004,in scope
+pricing,Payment handling,payment mode summary,yes,yes,yes,004,in scope
+pricing,Payment handling,branch-wise collection,yes,yes,yes,004,in scope
+pricing,Payment handling,date-wise collection,yes,yes,yes,004,in scope
+pricing,Payment handling,payment reconciliation,yes,yes,yes,004,in scope
+pricing,Billing accuracy controls,low stock warning,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,negative stock alert,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,expiry warning,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,wrong barcode alert,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,rate change control,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,discount permission,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,tax validation,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,customer credit limit alert,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,bill save confirmation,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,edit permission,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,delete permission,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,return validation,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,purchase cost reference,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,margin warning,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,minimum selling price warning,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,maximum discount limit,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,decimal quantity support,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,weight quantity support,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,unit conversion support,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,batch validation,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,serial validation,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,stock mismatch alert,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,counter audit trail,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,cashier accountability,yes,yes,yes,003,in scope
+pricing,Billing accuracy controls,bill change log,yes,yes,yes,003,in scope
+pricing,Product master management,product creation,yes,yes,yes,002,in scope
+pricing,Product master management,product editing,yes,yes,yes,002,in scope
+pricing,Product master management,item code,yes,yes,yes,002,in scope
+pricing,Product master management,product name,yes,yes,yes,002,in scope
+pricing,Product master management,short name,yes,yes,yes,002,in scope
+pricing,Product master management,category,yes,yes,yes,002,in scope
+pricing,Product master management,subcategory,yes,yes,yes,002,in scope
+pricing,Product master management,brand,yes,yes,yes,002,in scope
+pricing,Product master management,manufacturer,yes,yes,yes,002,in scope
+pricing,Product master management,supplier link,yes,yes,yes,002,in scope
+pricing,Product master management,purchase rate,yes,yes,yes,002,in scope
+pricing,Product master management,sales rate,yes,yes,yes,002,in scope
+pricing,Product master management,MRP,yes,yes,yes,002,in scope
+pricing,Product master management,wholesale rate,yes,yes,yes,002,in scope
+pricing,Product master management,retail rate,yes,yes,yes,002,in scope
+pricing,Product master management,tax rate,yes,yes,yes,002,in scope
+pricing,Product master management,HSN code,yes,yes,yes,002,in scope
+pricing,Product master management,barcode,yes,yes,yes,002,in scope
+pricing,Product master management,multiple barcode,yes,yes,yes,002,in scope
+pricing,Product master management,image upload,yes,yes,yes,002,in scope
+pricing,Product master management,description,yes,yes,yes,002,in scope
+pricing,Product master management,unit selection,yes,yes,yes,002,in scope
+pricing,Product master management,packing size,yes,yes,yes,002,in scope
+pricing,Product master management,opening stock,yes,yes,yes,002,in scope
+pricing,Product master management,reorder level,yes,yes,yes,002,in scope
+pricing,Product master management,status control,yes,yes,yes,002,in scope
+pricing,Product master management,price history,yes,yes,yes,002,in scope
+pricing,Product master management,stock history,yes,yes,yes,002,in scope
+pricing,Product master management,margin field,yes,yes,yes,002,in scope
+pricing,Product master management,product notes,yes,yes,yes,002,in scope
+pricing,Product master management,product search,yes,yes,yes,002,in scope
+pricing,Barcode and label features,barcode generation,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode printing,yes,yes,yes,011,in scope
+pricing,Barcode and label features,multiple barcode support,yes,yes,yes,011,in scope
+pricing,Barcode and label features,supplier barcode entry,yes,yes,yes,011,in scope
+pricing,Barcode and label features,internal barcode entry,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode label design,yes,yes,yes,011,in scope
+pricing,Barcode and label features,price tag design,yes,yes,yes,011,in scope
+pricing,Barcode and label features,shelf label,yes,yes,yes,011,in scope
+pricing,Barcode and label features,product label,yes,yes,yes,011,in scope
+pricing,Barcode and label features,garment tag,yes,yes,yes,011,in scope
+pricing,Barcode and label features,footwear tag,yes,yes,yes,011,in scope
+pricing,Barcode and label features,jewellery tag,yes,yes,yes,011,in scope
+pricing,Barcode and label features,sticker printing,yes,yes,yes,011,in scope
+pricing,Barcode and label features,tag size selection,yes,yes,yes,011,in scope
+pricing,Barcode and label features,batch barcode,yes,yes,yes,011,in scope
+pricing,Barcode and label features,product barcode,yes,yes,yes,011,in scope
+pricing,Barcode and label features,weight barcode,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode scan testing,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode duplicate check,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode search,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode replacement,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode import,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode export,yes,yes,yes,011,in scope
+pricing,Barcode and label features,thermal label support,yes,yes,yes,011,in scope
+pricing,Barcode and label features,roll label support,yes,yes,yes,011,in scope
+pricing,Barcode and label features,custom label text,yes,yes,yes,011,in scope
+pricing,Barcode and label features,MRP printing,yes,yes,yes,011,in scope
+pricing,Barcode and label features,offer price printing,yes,yes,yes,011,in scope
+pricing,Barcode and label features,barcode-wise billing,yes,yes,yes,011,in scope
+pricing,Stock management,stock in,yes,yes,yes,007,in scope
+pricing,Stock management,stock out,yes,yes,yes,007,in scope
+pricing,Stock management,opening stock,yes,yes,yes,007,in scope
+pricing,Stock management,live stock view,yes,yes,yes,007,in scope
+pricing,Stock management,item-wise stock,yes,yes,yes,007,in scope
+pricing,Stock management,category-wise stock,yes,yes,yes,007,in scope
+pricing,Stock management,brand-wise stock,yes,yes,yes,007,in scope
+pricing,Stock management,branch-wise stock,yes,yes,yes,007,in scope
+pricing,Stock management,shelf stock,yes,yes,yes,007,in scope
+pricing,Stock management,minimum stock,yes,yes,yes,007,in scope
+pricing,Stock management,maximum stock,yes,yes,yes,007,in scope
+pricing,Stock management,reorder alert,yes,yes,yes,007,in scope
+pricing,Stock management,fast moving stock,yes,yes,yes,007,in scope
+pricing,Stock management,slow moving stock,yes,yes,yes,007,in scope
+pricing,Stock management,damaged stock,yes,yes,yes,007,in scope
+pricing,Stock management,expired stock,yes,yes,yes,007,in scope
+pricing,Stock management,available stock,yes,yes,yes,007,in scope
+pricing,Stock management,negative stock control,yes,yes,yes,007,in scope
+pricing,Stock management,manual stock adjustment,yes,yes,yes,007,in scope
+pricing,Stock management,stock transfer,yes,yes,yes,007,in scope
+pricing,Stock management,stock receipt,yes,yes,yes,007,in scope
+pricing,Stock management,stock audit,yes,yes,yes,007,in scope
+pricing,Stock management,physical verification,yes,yes,yes,007,in scope
+pricing,Stock management,stock correction,yes,yes,yes,007,in scope
+pricing,Stock management,stock valuation,yes,yes,yes,007,in scope
+pricing,Purchase management,purchase entry,yes,yes,yes,008,in scope
+pricing,Purchase management,supplier invoice entry,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase return,yes,yes,yes,008,in scope
+pricing,Purchase management,debit note,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase rate update,yes,yes,yes,008,in scope
+pricing,Purchase management,tax calculation,yes,yes,yes,008,in scope
+pricing,Purchase management,freight entry,yes,yes,yes,008,in scope
+pricing,Purchase management,loading charge,yes,yes,yes,008,in scope
+pricing,Purchase management,discount entry,yes,yes,yes,008,in scope
+pricing,Purchase management,free quantity,yes,yes,yes,008,in scope
+pricing,Purchase management,scheme quantity,yes,yes,yes,008,in scope
+pricing,Purchase management,batch entry,yes,yes,yes,008,in scope
+pricing,Purchase management,expiry date entry,yes,yes,yes,008,in scope
+pricing,Purchase management,barcode creation from purchase,yes,yes,yes,008,in scope
+pricing,Purchase management,supplier product code,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase order,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase receipt,yes,yes,yes,008,in scope
+pricing,Purchase management,pending purchase,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase approval,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase history,yes,yes,yes,008,in scope
+pricing,Purchase management,supplier-wise purchase,yes,yes,yes,008,in scope
+pricing,Purchase management,date-wise purchase,yes,yes,yes,008,in scope
+pricing,Purchase management,item-wise purchase,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase payment,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase due,yes,yes,yes,008,in scope
+pricing,Purchase management,purchase report,yes,yes,yes,008,in scope
+pricing,Purchase management,cost tracking,yes,yes,yes,008,in scope
+pricing,Batch and expiry management,batch number,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch-wise stock,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,expiry date,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,manufacturing date,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,expiry alert,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,expired item blocking,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,near-expiry report,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch selection at billing,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch purchase history,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch sales history,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch return,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch transfer,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch adjustment,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch barcode,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch margin,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch MRP,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch purchase rate,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch sales rate,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch supplier,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch quantity,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,batch stock valuation,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,expiry notification,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,cosmetics expiry tracking,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,food expiry tracking,yes,yes,yes,007,in scope
+pricing,Batch and expiry management,FMCG date control,yes,yes,yes,007,in scope
+pricing,Sales management,sales entry,yes,yes,yes,014,in scope
+pricing,Sales management,sales return,yes,yes,yes,014,in scope
+pricing,Sales management,exchange bill,yes,yes,yes,014,in scope
+pricing,Sales management,estimate conversion,yes,yes,yes,014,in scope
+pricing,Sales management,quotation conversion,yes,yes,yes,014,in scope
+pricing,Sales management,counter sale,yes,yes,yes,014,in scope
+pricing,Sales management,credit sale,yes,yes,yes,014,in scope
+pricing,Sales management,wholesale sale,yes,yes,yes,014,in scope
+pricing,Sales management,retail sale,yes,yes,yes,014,in scope
+pricing,Sales management,branch sale,yes,yes,yes,014,in scope
+pricing,Sales management,salesperson-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,customer-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,item-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,category-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,payment-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,tax-wise sale,yes,yes,yes,014,in scope
+pricing,Sales management,daily sale,yes,yes,yes,014,in scope
+pricing,Sales management,weekly sale,yes,yes,yes,014,in scope
+pricing,Sales management,monthly sale,yes,yes,yes,014,in scope
+pricing,Sales management,yearly sale,yes,yes,yes,014,in scope
+pricing,Sales management,sale comparison,yes,yes,yes,014,in scope
+pricing,Sales management,sale profit,yes,yes,yes,014,in scope
+pricing,Sales management,sale margin,yes,yes,yes,014,in scope
+pricing,Sales management,bill-wise profit,yes,yes,yes,014,in scope
+pricing,Sales management,return impact,yes,yes,yes,014,in scope
+pricing,Return and exchange features,sales return bill,yes,yes,yes,005,in scope
+pricing,Return and exchange features,item return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,full bill return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,partial return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,exchange item,yes,yes,yes,005,in scope
+pricing,Return and exchange features,return approval,yes,yes,yes,005,in scope
+pricing,Return and exchange features,refund mode,yes,yes,yes,005,in scope
+pricing,Return and exchange features,credit note,yes,yes,yes,005,in scope
+pricing,Return and exchange features,replacement entry,yes,yes,yes,005,in scope
+pricing,Return and exchange features,damaged return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,expired return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,customer return history,yes,yes,yes,005,in scope
+pricing,Return and exchange features,return without bill control,yes,yes,yes,005,in scope
+pricing,Return and exchange features,bill search for return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,barcode return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,batch return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,serial return,yes,yes,yes,005,in scope
+pricing,Return and exchange features,return stock update,yes,yes,yes,005,in scope
+pricing,Return and exchange features,non-returnable item setting,yes,yes,yes,005,in scope
+pricing,Return and exchange features,return period setting,yes,yes,yes,005,in scope
+pricing,Return and exchange features,return discount adjustment,yes,yes,yes,005,in scope
+pricing,Return and exchange features,payment adjustment,yes,yes,yes,005,in scope
+pricing,Customer management,customer creation,yes,yes,yes,009,in scope
+pricing,Customer management,mobile number entry,yes,yes,yes,009,in scope
+pricing,Customer management,address entry,yes,yes,yes,009,in scope
+pricing,Customer management,GST number,yes,yes,yes,009,in scope
+pricing,Customer management,credit customer,yes,yes,yes,009,in scope
+pricing,Customer management,loyalty customer,yes,yes,yes,009,in scope
+pricing,Customer management,customer balance,yes,yes,yes,009,in scope
+pricing,Customer management,customer credit limit,yes,yes,yes,009,in scope
+pricing,Customer management,customer bill history,yes,yes,yes,009,in scope
+pricing,Customer management,customer return history,yes,yes,yes,009,in scope
+pricing,Customer management,customer payment history,yes,yes,yes,009,in scope
+pricing,Customer management,customer outstanding,yes,yes,yes,009,in scope
+pricing,Customer management,customer statement,yes,yes,yes,009,in scope
+pricing,Customer management,customer note,yes,yes,yes,009,in scope
+pricing,Customer management,customer search,yes,yes,yes,009,in scope
+pricing,Customer management,mobile search,yes,yes,yes,009,in scope
+pricing,Customer management,customer import,yes,yes,yes,009,in scope
+pricing,Customer management,customer export,yes,yes,yes,009,in scope
+pricing,Supplier management,supplier creation,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier contact,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier GST number,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier address,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier product mapping,yes,yes,yes,008,in scope
+pricing,Supplier management,purchase history,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier payment,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier due,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier statement,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier return,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier credit note,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier debit note,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier-wise item list,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier outstanding,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier search,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier category,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier bank details,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier terms,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier lead time,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier price comparison,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier purchase order,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier invoice tracking,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier ledger,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier report,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier import,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier expor,yes,yes,yes,008,in scope
+pricing,Supplier management,supplier communication,yes,yes,yes,008,in scope
+pricing,Staff and cashier tools,user creation,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,role assignment,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,permission control,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,cashier login,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,manager login,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,admin login,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,counter assignment,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,salesperson tagging,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,commission tracking,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,shift opening,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,shift closing,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,cash drawer tracking,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,user activity,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,password control,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,module access,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,report access,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,price edit permission,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,discount permission,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,return permission,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,delete permission,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,purchase access,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,stock access,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,branch access,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,user-wise sales,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,cashier-wise payment,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,staff accountability,yes,yes,yes,001,in scope
+pricing,Staff and cashier tools,secure logout,yes,yes,yes,001,in scope
+pricing,Daily reporting,daily sales report,yes,yes,yes,014,in scope
+pricing,Daily reporting,daily purchase report,yes,yes,yes,014,in scope
+pricing,Daily reporting,daily return report,yes,yes,yes,014,in scope
+pricing,Daily reporting,payment collection report,yes,yes,yes,014,in scope
+pricing,Daily reporting,cash report,yes,yes,yes,014,in scope
+pricing,Daily reporting,UPI report,yes,yes,yes,014,in scope
+pricing,Daily reporting,card report,yes,yes,yes,014,in scope
+pricing,Daily reporting,credit report,yes,yes,yes,014,in scope
+pricing,Daily reporting,expense report,yes,yes,yes,014,in scope
+pricing,Daily reporting,profit summary,yes,yes,yes,014,in scope
+pricing,Daily reporting,item movement,yes,yes,yes,014,in scope
+pricing,Daily reporting,stock summary,yes,yes,yes,014,in scope
+pricing,Daily reporting,tax summary,yes,yes,yes,014,in scope
+pricing,Daily reporting,counter summary,yes,yes,yes,014,in scope
+pricing,Daily reporting,branch summary ( Mobile App),yes,yes,yes,014,in scope
+pricing,Daily reporting,user summary,yes,yes,yes,014,in scope
+pricing,Daily reporting,customer due,yes,yes,yes,014,in scope
+pricing,Daily reporting,supplier due,yes,yes,yes,014,in scope
+pricing,Daily reporting,low stock,yes,yes,yes,014,in scope
+pricing,Daily reporting,expiry alert,yes,yes,yes,014,in scope
+pricing,Daily reporting,cancelled bill,yes,yes,yes,014,in scope
+pricing,Daily reporting,edited bill,yes,yes,yes,014,in scope
+pricing,Daily reporting,reprint report,yes,yes,yes,014,in scope
+pricing,Daily reporting,bill count,yes,yes,yes,014,in scope
+pricing,Daily reporting,average bill value,yes,yes,yes,014,in scope
+pricing,Daily reporting,top products,yes,yes,yes,014,in scope
+pricing,Daily reporting,top customers,yes,yes,yes,014,in scope
+pricing,Daily reporting,day-end summary,yes,yes,yes,014,in scope
+pricing,Management reports,sales analysis,yes,yes,yes,014,in scope
+pricing,Management reports,purchase analysis,yes,yes,yes,014,in scope
+pricing,Management reports,profit analysis,yes,yes,yes,014,in scope
+pricing,Management reports,margin analysis,yes,yes,yes,014,in scope
+pricing,Management reports,stock valuation,yes,yes,yes,014,in scope
+pricing,Management reports,inventory ageing,yes,yes,yes,014,in scope
+pricing,Management reports,customer analysis,yes,yes,yes,014,in scope
+pricing,Management reports,supplier analysis,yes,yes,yes,014,in scope
+pricing,Management reports,branch comparison,yes,yes,yes,014,in scope
+pricing,Management reports,category performance,yes,yes,yes,014,in scope
+pricing,Management reports,brand performance,yes,yes,yes,014,in scope
+pricing,Management reports,salesperson performance,yes,yes,yes,014,in scope
+pricing,Management reports,payment trend,yes,yes,yes,014,in scope
+pricing,Management reports,monthly summary,yes,yes,yes,014,in scope
+pricing,Management reports,yearly summary,yes,yes,yes,014,in scope
+pricing,Management reports,tax report,yes,yes,yes,014,in scope
+pricing,Management reports,outstanding report,yes,yes,yes,014,in scope
+pricing,Management reports,ledger report,yes,yes,yes,014,in scope
+pricing,Management reports,product movement,yes,yes,yes,014,in scope
+pricing,Management reports,fast moving item,yes,yes,yes,014,in scope
+pricing,Management reports,slow moving item,yes,yes,yes,014,in scope
+pricing,Management reports,dead stock,yes,yes,yes,014,in scope
+pricing,Management reports,reorder report,yes,yes,yes,014,in scope
+pricing,Management reports,discount report,yes,yes,yes,014,in scope
+pricing,Management reports,return analysis,yes,yes,yes,014,in scope
+pricing,Management reports,expense summary,yes,yes,yes,014,in scope
+pricing,Management reports,business growth view,yes,yes,yes,014,in scope
+pricing,Tax and compliance support,tax invoice fields,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,GST-style tax summary,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,HSN entry,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax percentage,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax-inclusive price,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax-exclusive price,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,item tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,bill tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,purchase tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,sales tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax report,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,input tax view,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,output tax view,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax category,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax exemption,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,customer GST number,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,supplier GST number,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax-wise sale,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax-wise purchase,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax adjustment,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,return tax calculation,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,credit note tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,debit note tax,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,taxable value,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,tax split display,yes,yes,yes,006,in scope
+pricing,Tax and compliance support,export-ready reporting,yes,yes,yes,006,in scope
+pricing,Profit and margin tracking,purchase cost tracking,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,sales price tracking,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,gross profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,bill-wise profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,item-wise profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,category profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,brand profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,supplier profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,customer profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,branch profit,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,margin percentage,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,markup percentage,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,discount impact,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,return impact,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,wastage impact,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,damaged stock impact,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,expiry loss,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,dead stock cost,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,purchase cost change,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,price change history,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,minimum margin alert,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,profit report,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,margin report,yes,yes,yes,014,in scope
+pricing,Profit and margin tracking,management dashboard,yes,yes,yes,014,in scope
+pricing,Headline features,Mobile Reporting App,no,no,yes,018,in scope
+pricing,Headline features,Mobile Billing App,no,no,yes,018,in scope
+pricing,Headline features,UPI Option,no,yes,yes,004,in scope
+pricing,Headline features,Barcode Design tool,no,no,yes,011,in scope
+pricing,Headline features,Ai purchase Entry,no,yes,yes,,excluded (AI)
+pricing,Headline features,Whatsapp,no,yes,yes,016,in scope
+pricing,Headline features,SMS,no,yes,yes,016,in scope
+pricing,Headline features,Dual Sale Panel,yes,yes,yes,003,in scope
+pricing,Headline features,Cloud Backup,no,yes,yes,017,in scope
+pricing,Headline features,Gorilla Technology,no,yes,yes,,unclear
+pricing,Headline features,Multi PC sharing,add-on,add-on,add-on,017,in scope
+pricing,Headline features,Ecommerce Connectivity,add-on,add-on,add-on,019,in scope
+pricing,Dashboard and decision tools,sales dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,stock dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,purchase dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,customer dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,supplier dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,payment dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,profit dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,branch dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,cashier dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,alert dashboard,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,summary cards,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,date filter,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,branch filter,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,category filter,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,item filter,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,export option,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,print option,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,quick drill-down,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,today status,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,pending tasks,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,low stock view,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,due payment view,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,expiry view,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,best seller view,yes,yes,yes,014,in scope
+pricing,Dashboard and decision tools,business snapshot,yes,yes,yes,014,in scope
+pricing,WhatsApp communication,bill sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,invoice PDF sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,offer sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,product detail sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,payment reminder,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,credit reminder,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,order confirmation,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,delivery update,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,customer greeting,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,festival message,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,new arrival alert,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,estimate sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,quotation sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,due statement sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,return confirmation,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,service update,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,branch contact sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,catalogue sharing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,digital receipt,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,reduced printing,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,customer convenience,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,mobile-first communication,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,quick send option,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,saved customer number,yes,yes,yes,016,in scope
+pricing,WhatsApp communication,professional after-sale follow-up,yes,yes,yes,016,in scope
+pricing,SMS notification,bill SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,payment SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,due reminder,yes,yes,yes,016,in scope
+pricing,SMS notification,order SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,return SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,offer SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,customer welcome SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,loyalty SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,birthday SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,anniversary SMS,yes,yes,yes,016,in scope
+pricing,SMS notification,transaction alert,yes,yes,yes,016,in scope
+pricing,SMS notification,purchase confirmation,yes,yes,yes,016,in scope
+pricing,SMS notification,service completion,yes,yes,yes,016,in scope
+pricing,SMS notification,delivery message,yes,yes,yes,016,in scope
+pricing,SMS notification,credit alert,yes,yes,yes,016,in scope
+pricing,SMS notification,balance alert,yes,yes,yes,016,in scope
+pricing,SMS notification,payment received alert,yes,yes,yes,016,in scope
+pricing,SMS notification,invoice number alert,yes,yes,yes,016,in scope
+pricing,SMS notification,short receipt text,yes,yes,yes,016,in scope
+pricing,SMS notification,customer transparency,yes,yes,yes,016,in scope
+pricing,SMS notification,instant update,yes,yes,yes,016,in scope
+pricing,SMS notification,counter confirmation,yes,yes,yes,016,in scope
+pricing,SMS notification,customer trust building,yes,yes,yes,016,in scope
+pricing,Loyalty and retention options,customer group,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,loyalty points,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,reward balance,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,purchase history,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,repeat customer tracking,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,customer category,yes,yes,yes,009,in scope
+pricing,Loyalty and retention options,special price,yes,yes,yes,009,in scope
+pricing,Offer and discount management,item discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,bill discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,category discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,brand discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,customer discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,quantity discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,percentage discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,amount discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,special rate,yes,yes,yes,010,in scope
+pricing,Offer and discount management,offer price,yes,yes,yes,010,in scope
+pricing,Offer and discount management,MRP savings,yes,yes,yes,010,in scope
+pricing,Offer and discount management,buy more save more,yes,yes,yes,010,in scope
+pricing,Offer and discount management,seasonal offer,yes,yes,yes,010,in scope
+pricing,Offer and discount management,festival offer,yes,yes,yes,010,in scope
+pricing,Offer and discount management,clearance offer,yes,yes,yes,010,in scope
+pricing,Offer and discount management,coupon offer,yes,yes,yes,010,in scope
+pricing,Offer and discount management,staff-controlled discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,manager-approved discount,yes,yes,yes,010,in scope
+pricing,Offer and discount management,maximum discount limit,yes,yes,yes,010,in scope
+pricing,Offer and discount management,discount report,yes,yes,yes,010,in scope
+pricing,Offer and discount management,discount impact,yes,yes,yes,010,in scope
+pricing,Digital catalogue and e-commerce support,product catalogue,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,product image,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,product description,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,category view,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,customer app support,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,online order support,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,product sync,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,stock sync,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,order billing,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,online customer record,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,e-commerce connectivity,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,product availability display,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,price update,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,catalogue sharing,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,order confirmation,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,customer browsing,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,retail and online management,yes,yes,yes,019,in scope
+pricing,Digital catalogue and e-commerce support,reduced duplicate entry,yes,yes,yes,019,in scope
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+pricing,Hardware connectivity,New feature,yes,yes,yes,,placeholder on source page
+tutorials,,Company Master Configuration,,,,001,in scope
+tutorials,,Upload Company Logo,,,,001,in scope
+tutorials,,Multi-Company Creation,,,,001,in scope
+tutorials,,Change Currency Symbol,,,,001,in scope
+tutorials,,Multi-User Logins,,,,001,in scope
+tutorials,,Granular User Access Control,,,,001,in scope
+tutorials,,Task Alarms and Reminders,,,,001,in scope
+tutorials,,Personal Manual Contact List,,,,001,in scope
+tutorials,,Customer & Supplier Contact Diary,,,,001,in scope
+tutorials,,Master Contact Directory,,,,001,in scope
+tutorials,,Categories and Subcategories,,,,002,in scope
+tutorials,,Universal Unit Settings,,,,002,in scope
+tutorials,,Product Bulk Sheet Editor,,,,002,in scope
+tutorials,,Permanent Base Price Editing,,,,002,in scope
+tutorials,,Combo Pack Builder,,,,002,in scope
+tutorials,,Barcode Counter Reset,,,,002,in scope
+tutorials,,Two Different Sales Panels,,,,003,in scope
+tutorials,,Estimates & Quotations,,,,003,in scope
+tutorials,,Service Creation & Billing Engine,,,,003,in scope
+tutorials,,Multi-Salesperson Split Billing,,,,003,in scope
+tutorials,,Deep Search Filters,,,,003,in scope
+tutorials,,Flexible Payment Modes & Digital Sharing,,,,004,in scope
+tutorials,,Multi-Payment Revenue Breakdowns,,,,004,in scope
+tutorials,,Custom Tax Categories,,,,006,in scope
+tutorials,,Inclusive or Exclusive Tax Options,,,,006,in scope
+tutorials,,Tax Group Sorting,,,,006,in scope
+tutorials,,Direct Stock Entry,,,,007,in scope
+tutorials,,Physical Stock Realignment,,,,007,in scope
+tutorials,,Inventory Damage & Shrinkage Register,,,,007,in scope
+tutorials,,Minimum Stock Level Triggers,,,,007,in scope
+tutorials,,Color-Coded Batch Expiry Alerts,,,,007,in scope
+tutorials,,Advanced Inventory Search,,,,007,in scope
+tutorials,,Live Stock-In-Hand Analytics,,,,007,in scope
+tutorials,,Stock In and Stock Out Summaries,,,,007,in scope
+tutorials,,Stock Journey Metrics,,,,007,in scope
+tutorials,,Supplier Outstanding Payments,,,,008,in scope
+tutorials,,Supplier Outstanding Balance Records,,,,008,in scope
+tutorials,,Detailed Supplier Transaction Ledgers,,,,008,in scope
+tutorials,,Procurement Inward Summaries,,,,008,in scope
+tutorials,,Customer Credit & Receipts,,,,009,in scope
+tutorials,,Credit Terms Tracking,,,,009,in scope
+tutorials,,Customer Outstanding Balance Sheets,,,,009,in scope
+tutorials,,Loyalty Card Management,,,,009,in scope
+tutorials,,Adjustable Loyalty Settings,,,,009,in scope
+tutorials,,Customer Loyalty Ledgers,,,,009,in scope
+tutorials,,Customer Visit Tracking Logs,,,,009,in scope
+tutorials,,Customer & Supplier Bulk Editor,,,,009,in scope
+tutorials,,Promotional Campaign Engine,,,,010,in scope
+tutorials,,Volume-Based Tier Pricing,,,,010,in scope
+tutorials,,Fixed Value Matrix Offers,,,,010,in scope
+tutorials,,Section & Rack Promotions,,,,010,in scope
+tutorials,,Seasonal Gift Vouchers,,,,010,in scope
+tutorials,,Customer Gift Offer Tools,,,,010,in scope
+tutorials,,Customer-Specific Discounts,,,,010,in scope
+tutorials,,Weighing Scale Integrations,,,,011,in scope
+tutorials,,Income and Expense Vouchers,,,,012,in scope
+tutorials,,Income & Expense Account Heads,,,,012,in scope
+tutorials,,Smart Expense Auditing,,,,012,in scope
+tutorials,,Precision Cheque Printing,,,,012,in scope
+tutorials,,Multi-Branch Corporate Banking,,,,012,in scope
+tutorials,,Bank Account Statement Management,,,,012,in scope
+tutorials,,Exhaustive General Cash Book,,,,012,in scope
+tutorials,,Standard Corporate Trial Balance,,,,012,in scope
+tutorials,,Live Corporate Balance Sheet,,,,012,in scope
+tutorials,,Income & Expense Dashboards,,,,012,in scope
+tutorials,,Integrated Staff Payroll Module,,,,013,in scope
+tutorials,,Salary Slips and Compensation Reports,,,,013,in scope
+tutorials,,Salesperson Commission Management,,,,013,in scope
+tutorials,,Salesperson Ledger Reports,,,,013,in scope
+tutorials,,Staff Ledgers & Receipts,,,,013,in scope
+tutorials,,Salesperson Bulk Editor,,,,013,in scope
+tutorials,,Unified Operational Dashboard,,,,014,in scope
+tutorials,,Purchase and Sales Dashboards,,,,014,in scope
+tutorials,,Multi-Dimensional Sales Summaries,,,,014,in scope
+tutorials,,Granular Profit & Loss Reports,,,,014,in scope
+tutorials,,Fast-Moving vs. Slow-Moving Analytics,,,,014,in scope
+tutorials,,Service Billing Analytics,,,,014,in scope
+tutorials,,Outstanding Analysis Statement,,,,014,in scope
+tutorials,,Inventory Lifecycle & Sell-Through Reports,,,,014,in scope
+tutorials,,Inter-Branch Digital Stock Transfers,,,,015,in scope
+tutorials,,Branch Arrival Verification,,,,015,in scope
+tutorials,,Branch-to-Main-Office Returns,,,,015,in scope
+tutorials,,Targeted Customer Offer Messages,,,,016,in scope
+tutorials,,Simple Data Migration,,,,017,in scope
+tutorials,,Mobile Reporting App Sync,,,,018,in scope
+tutorials,,E-Commerce Website Connectivity,,,,019,in scope
+tutorials,,Automated Online Product Sync,,,,019,in scope
+tutorials,,Central Online E-Commerce Control Center,,,,019,in scope
+tutorials,,Instant Product Catalogue Maker,,,,019,in scope
+tutorials,,AI-Powered Purchase Entry,,,,,excluded (AI)
