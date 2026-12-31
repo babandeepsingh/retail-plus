@@ -1,6 +1,6 @@
 # Release 1 data model
 
-**Status:** waiting for owner approval. Column details are settled in migrations.
+**Status:** approved. Column details are settled in migrations. Tables are added in the step that first needs them.
 
 ## Rules
 

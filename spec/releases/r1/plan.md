@@ -1,6 +1,6 @@
 # Release 1 technical plan
 
-**Status:** waiting for owner approval | **Covers:** all `[R1]` requirements
+**Status:** approved 2026-12-31, step 1 in progress | **Covers:** all `[R1]` requirements
 
 ## Shape
 
@@ -14,7 +14,7 @@ One Next.js application and one Postgres database per deployment. A customer cop
 | Sign-in | Fixed username and password from the deployment settings, with a signed cookie | Owner's choice (C-17). No accounts, no sign-up, nothing for a stranger to fill. |
 | API | Next.js route handlers under `/api` in the same project | One backend, no separate service. Vercel runs these as functions automatically. They also run on any Node.js server. |
 | Input checking | Zod, on the server for every action | One definition for form and server |
-| Screens | Tailwind CSS and shadcn/ui | Accessible components we own and can restyle |
+| Screens | Tailwind CSS. shadcn/ui components are added when a screen needs one. | Plain HTML controls cover step 1 |
 | Tests | Vitest for calculations, real Postgres for transactions, Playwright for the counter | Money and stock errors come from the database layer, so it is not mocked |
 | Hosting | Vercel, functions in Singapore | Next to the database. Neon has no India region. |
 
@@ -44,8 +44,8 @@ Exact versions are pinned when the project is created.
 |---|---|:---:|
 | `DATABASE_URL` | Everyday database login with limited rights | Yes |
 | `DATABASE_ADMIN_URL` | Migrations and setup only | Yes |
-| `OWNER_USERNAME`, `OWNER_PASSWORD_HASH` | The full-access login. The password itself is not stored. | Yes |
-| `VIEWER_USERNAME`, `VIEWER_PASSWORD_HASH` | Read-only login. Off when empty. | Yes |
+| `OWNER_USERNAME`, `OWNER_PASSWORD` | The full-access login, at least 12 characters. Kept only in the host's encrypted settings, never in the database or code. | Yes |
+| `VIEWER_USERNAME`, `VIEWER_PASSWORD` | Read-only login. Off when empty. | Yes |
 | `AUTH_SECRET` | Signs the login cookie. Different for every copy. | Yes |
 | `APP_URL` | Address of this copy | No |
 | `SOURCE_URL` | Source of the running version (AGPL) | No |
@@ -90,15 +90,10 @@ The demo has no scheduled jobs. Automatic daily backup is added before the first
 | Free Neon keeps 6 hours of history and 1 GB per project | Daily backup must work before a real shop starts |
 | Free compute is 100 unit-hours a month | About 400 hours at the smallest size, or 13 hours a day. Busy shops need a paid database. |
 | Vercel's free plan is for non-commercial use | Use it for the demo. Real shops need Pro or other hosting. |
+| Drizzle's migration generator pulls in an old esbuild with moderate warnings | Developer tool only. It is not part of the deployed app. |
 | Browser printing shows a dialog | Document silent-printing setup. Test with the pilot shop's printer. |
 | GST mistakes | Accountant approves the sample bills before any real use |
 
-## Approval checklist
+## Approved
 
-- [ ] Technology choices
-- [ ] Build order
-- [ ] C-08 (warn on negative stock) and C-09 (average cost)
-- [ ] Creating a `main` branch as the default and production branch
-- [ ] Creating one Neon project and one Vercel project named `retail-plus`
-
-After approval, the next document is `tasks.md`.
+The owner approved the choices above on 2026-12-31, including C-08 (warn on negative stock), C-09 (average cost), a `main` branch for production, and one Neon and one Vercel project named `retail-plus`. Work is tracked in [tasks.md](tasks.md).

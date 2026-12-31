@@ -2,7 +2,7 @@
 
 Retail billing, stock and accounts software for Indian shops. The feature baseline is [Retail Daddy](https://retaildaddy.in), studied from its public website on 2026-12-31. Retail Plus is free software under [AGPL-3.0](../LICENSE).
 
-**Status:** main decisions made. The [release 1 plan](releases/r1/plan.md) is waiting for approval. No code exists yet.
+**Status:** main decisions made. Release 1 is being built. See [tasks.md](releases/r1/tasks.md).
 
 ## Start here
 
@@ -21,9 +21,9 @@ The process follows [Microsoft's spec-driven development article](https://develo
 | 1. Constitution | [constitution.md](constitution.md) | Draft |
 | 2. Specify | [features/](features/) (one `spec.md` per feature) | Draft |
 | 3. Clarify | [clarifications.md](clarifications.md) | Main questions answered |
-| 4. Plan | [releases/r1/](releases/r1/plan.md) | **Waiting for approval** |
-| 5. Tasks | `releases/r1/tasks.md` | Not started |
-| 6. Implement | Code and tests | Not started |
+| 4. Plan | [releases/r1/](releases/r1/plan.md) | Approved |
+| 5. Tasks | [releases/r1/tasks.md](releases/r1/tasks.md) | Step 1 |
+| 6. Implement | Code and tests | Step 1 |
 | 7. Validate | Results checked against each spec | Not started |
 
 A feature moves to Plan only when its open questions are answered and you have approved its spec.

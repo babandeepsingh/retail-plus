@@ -10,6 +10,8 @@
 | C-03 | Business model | Free and open source under AGPL-3.0. Paid customisation on request by email. |
 | C-04 | R1 scope | Accepted |
 | C-05 | Several PCs in one shop | Yes, from R1. Online-only makes this possible without extra work for the user. |
+| C-08 | Selling below zero stock | Allowed with a warning. The owner can block it. |
+| C-09 | Stock valuation | Weighted average cost |
 | C-12 | Product name | Retail Plus for now |
 | C-13 | Hosting model | One public demo. Each customer gets a separate deployment, address and database. |
 | C-17 | Accounts in R1 | None. One fixed owner login, plus an optional read-only login, kept in deployment settings. Staff accounts and roles move to R2. |
@@ -23,8 +25,6 @@ Work proceeds on the recommendation unless you say otherwise.
 |---|---|---|---|
 | C-06 | Languages | English first, with text kept translatable | R2 |
 | C-07 | E-invoice and e-way bill | R2, unless a pilot shop needs them by law | R2 |
-| C-08 | Selling below zero stock | Allowed with a warning. The owner can block it. | R1 plan |
-| C-09 | Stock valuation | Weighted average cost | R1 plan |
 | C-10 | WhatsApp and SMS providers | Open WhatsApp with a ready message in R1, choose a provider in R2 | R2 |
 | C-11 | UPI confirmation | Cashier confirms in R1, payment gateway in R2 | R2 |
 | C-15 | Customisation email address | Hidden until provided | Any time |

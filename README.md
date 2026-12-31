@@ -2,7 +2,11 @@
 
 Free, open-source billing, stock and GST software for Indian shops. It runs in the browser.
 
-**Status:** planning. There is nothing to install yet. Start with the [specification](spec/README.md) and the [release 1 plan](spec/releases/r1/plan.md).
+**Status:** early development. Sign-in, shop settings and the activity log work. Billing is not built yet.
+
+- [Install a copy](docs/install.md)
+- [Specification](spec/README.md)
+- [What is being built](spec/releases/r1/tasks.md)
 
 ## Licence
 
