@@ -14,7 +14,7 @@ Tasks are detailed one step at a time, because each step teaches us something ab
 | Activity log that cannot be edited | SET-09 | `tests/shop.test.ts` | Yes |
 | Home page, demo banner, source and contact links | OSS-01, OSS-07, OSS-08, OSS-09, OSS-11 | Browser check | Yes |
 | Install guide | OSS-06, OSS-10 | `docs/install.md` | Yes |
-| Demo live on Vercel and Neon | Plan, step 1 | Live check | No |
+| Demo live on Vercel and Neon | Plan, step 1 | Live check. Waiting for the owner to set the login. | Partly |
 
 Left for later steps, when there is something to apply them to:
 
