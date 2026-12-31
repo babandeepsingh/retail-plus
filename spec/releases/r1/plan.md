@@ -1,0 +1,98 @@
+# Release 1 technical plan
+
+**Status:** waiting for owner approval | **Covers:** all `[R1]` requirements
+
+## Shape
+
+One Next.js application and one Postgres database per deployment. A customer copy is the same code with different environment settings.
+
+| Concern | Choice | Why |
+|---|---|---|
+| App | Next.js 16, React 19, TypeScript | Owner's choice. Screens and server code in one project. |
+| Database | Postgres 17 or newer, on Neon for our copies | Owner's choice. Works on any Postgres, so self-hosters are not tied to Neon. |
+| Database access | Drizzle ORM with the standard `pg` driver | Typed SQL and reviewable migrations. Saving a bill needs a real multi-step transaction. |
+| Sign-in | Better Auth, stored in the same database | Open source, no outside account needed per customer |
+| Input checking | Zod, on the server for every action | One definition for form and server |
+| Screens | Tailwind CSS and shadcn/ui | Accessible components we own and can restyle |
+| Tests | Vitest for calculations, real Postgres for transactions, Playwright for the counter | Money and stock errors come from the database layer, so it is not mocked |
+| Hosting | Vercel, functions in Singapore | Next to the database. Neon has no India region. |
+
+Exact versions are pinned when the project is created.
+
+## Key decisions
+
+1. **Saving a bill.** One database transaction assigns the number, writes the bill, payments and stock movements, and updates balances. All succeed or none do.
+2. **Safe retries (SYN-11).** The browser creates a unique key per bill. The database refuses a second bill with that key and returns the first.
+3. **Fast scanning.** The billing screen loads a compact item list when it opens and refreshes it in the background, so a scan needs no server trip. The server rechecks prices, tax and permissions on save, and tells the cashier if anything changed.
+4. **Access.** Every server action goes through one check for sign-in and permission. Hiding a button is only cosmetic. An automated test calls each action signed out and as a viewer.
+5. **History cannot be edited.** The app's database login has no right to update or delete stock movements, payments or audit entries.
+6. **Printing.** Thermal and A4 bills are web pages with print styles. PDF comes from the browser's print dialog in R1.
+7. **Rounding.** Calculate tax per line to the paisa, then round the bill total to the rupee with a visible round-off line. The accountant must confirm this.
+
+## Demo
+
+- Public home and sign-in pages. Everything else needs sign-in.
+- No sign-up. The owner account comes from setup.
+- One read-only viewer account. The operator decides whether to publish its password.
+- Invented grocery data, a visible "Demo" banner, and a manual reset command.
+- Search engines are told not to index it.
+
+## Environment settings
+
+| Name | Purpose | Secret |
+|---|---|:---:|
+| `DATABASE_URL` | Everyday database login with limited rights | Yes |
+| `DATABASE_ADMIN_URL` | Migrations and setup only | Yes |
+| `AUTH_SECRET` | Signs sessions. Different for every copy. | Yes |
+| `APP_URL` | Address of this copy | No |
+| `SOURCE_URL` | Source of the running version (AGPL) | No |
+| `DEMO_MODE` | Shows the demo banner and allows reset | No |
+| `CONTACT_EMAIL` | Customisation contact. Hidden when empty. | No |
+| `CRON_SECRET`, `BACKUP_*` | Daily backup | Yes |
+
+The first owner's email and one-time password are given to the setup command, not stored as settings.
+
+## New customer copy
+
+1. Create a Neon project in Singapore.
+2. Create a Vercel project from the repository and fill in the settings.
+3. Run migrations and the setup command.
+4. Deploy, connect the customer's domain, sign in and change the password.
+
+Customer-specific code lives in a separate repository or branch. Its `SOURCE_URL` must point to source that the customer's users can obtain.
+
+## Build order
+
+Each step ends with something working on the demo.
+
+| Step | Result | Specs |
+|---|---|---|
+| 1 | Sign-in, roles, shop settings, audit log, demo live | 001, 020 |
+| 2 | Products, units, tax rates, import, bulk edit | 002, 006 |
+| 3 | **Billing, payments, till, stock and printing** | 003, 004, 006, 007 |
+| 4 | Purchases, suppliers and returns | 005, 008 |
+| 5 | Customer credit, expenses, WhatsApp link | 009, 012, 016 |
+| 6 | Labels, reports, GST report, export | 011, 014, 006 |
+| 7 | Backup, restore test, performance test, install guide | 017, 020 |
+
+## Limits and risks
+
+| Risk | Response |
+|---|---|
+| No internet means no billing | Accepted in C-01. Recommend a phone hotspot as a spare connection. |
+| Neon's free plan sleeps after 5 idle minutes | The first request after a pause is slower. Fine for a demo. |
+| Free Neon keeps 6 hours of history and 1 GB per project | Daily backup must work before a real shop starts |
+| Free compute is 100 unit-hours a month | About 400 hours at the smallest size, or 13 hours a day. Busy shops need a paid database. |
+| Vercel's free plan is for non-commercial use | Use it for the demo. Real shops need Pro or other hosting. |
+| Browser printing shows a dialog | Document silent-printing setup. Test with the pilot shop's printer. |
+| GST mistakes | Accountant approves the sample bills before any real use |
+
+## Approval checklist
+
+- [ ] Technology choices
+- [ ] Build order
+- [ ] C-08 (warn on negative stock) and C-09 (average cost)
+- [ ] Creating a `main` branch as the default and production branch
+- [ ] Creating one Neon project and one Vercel project named `retail-plus`
+
+After approval, the next document is `tasks.md`.

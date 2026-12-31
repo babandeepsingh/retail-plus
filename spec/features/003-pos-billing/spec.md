@@ -1,6 +1,6 @@
 # 003 Counter billing (POS)
 
-**Status:** Draft | **Prefix:** POS | **Depends on:** 001, 002, 004, 006, 007 | **Open questions:** C-01, C-05, C-08
+**Status:** Draft | **Prefix:** POS | **Depends on:** 001, 002, 004, 006, 007 | **Open question:** C-08
 
 The most important screen in the product.
 
@@ -10,7 +10,7 @@ The most important screen in the product.
 As a cashier, I scan items and finish the bill without touching the mouse.
 1. **Given** an open bill, **When** I scan an item, **Then** it is added with price, tax and running total. Scanning it again raises the quantity.
 2. **Given** an unknown barcode, **When** I scan it, **Then** a distinct sound and message appear, and nothing is added.
-3. **Given** no internet, **When** I complete a sale, **Then** it saves, prints and updates stock exactly as it does online.
+3. **Given** two counters, **When** both bill at once, **Then** each bill has its own number, and stock reflects both.
 
 ### Story 2: Serve the next customer while one waits (P1)
 1. **Given** a half-finished bill, **When** I hold it, **Then** the screen clears, and I can recall it later on the same counter with all its lines.
@@ -32,7 +32,7 @@ As a cashier, I scan items and finish the bill without touching the mouse.
 - **POS-04** [R1] Choose a customer or create one from the billing screen. Walk-in is the default.
 - **POS-05** [R1] Switch between retail and wholesale prices.
 - **POS-06** [R1] Show subtotal, discount, tax, round-off, total and savings against MRP at all times.
-- **POS-07** [R1] Hold, recall and discard bills. Held bills survive a restart and do not reduce stock.
+- **POS-07** [R1] Hold, recall and discard bills. Held bills are saved on the server, survive a restart and do not reduce stock.
 - **POS-08** [R1] Complete a bill in one step: number it, post stock and payment, then print.
 - **POS-09** [R1] Never create a duplicate bill when a key is pressed twice or power fails.
 - **POS-10** [R1] Preview, print, reprint (marked as duplicate) and search old bills by number, date, customer, item or amount.
@@ -64,6 +64,6 @@ Bill, Bill line, Held bill, Estimate, Quotation
 
 ## Success criteria
 
-- **SC-1** A scanned item appears within 100 ms with 100,000 items in the catalogue.
+- **SC-1** A scanned item appears within 100 ms with 20,000 active items, and within 1 second for larger catalogues.
 - **SC-2** A trained cashier completes a 10-item cash bill in under 45 seconds.
-- **SC-3** 1,000 completed sales with forced shutdowns produce no lost, duplicate or partly posted bill.
+- **SC-3** 1,000 completed sales with forced shutdowns and connection failures produce no lost, duplicate or partly posted bill.

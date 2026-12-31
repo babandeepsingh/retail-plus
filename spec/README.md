@@ -1,15 +1,16 @@
 # Retail Plus: specification
 
-Retail billing, stock and accounts software for Indian shops. The feature baseline is [Retail Daddy](https://retaildaddy.in), studied from its public website on 2026-12-31. "Retail Plus" is a working name taken from this repository.
+Retail billing, stock and accounts software for Indian shops. The feature baseline is [Retail Daddy](https://retaildaddy.in), studied from its public website on 2026-12-31. Retail Plus is free software under [AGPL-3.0](../LICENSE).
 
-**Status:** draft, waiting for review. No code, technical plan or task list exists yet, on purpose.
+**Status:** main decisions made. The [release 1 plan](releases/r1/plan.md) is waiting for approval. No code exists yet.
 
 ## Start here
 
 1. [research/pricing.md](research/pricing.md): what Retail Daddy charges, and what the small print adds
 2. [research/feature-catalogue.md](research/feature-catalogue.md): everything the product offers, by module
-3. [clarifications.md](clarifications.md): the decisions needed from you
+3. [clarifications.md](clarifications.md): decisions made and still open
 4. [roadmap.md](roadmap.md): what gets built first, and what is out of scope
+5. [releases/r1/plan.md](releases/r1/plan.md) and [data-model.md](releases/r1/data-model.md): how release 1 will be built
 
 ## How we work
 
@@ -19,9 +20,9 @@ The process follows [Microsoft's spec-driven development article](https://develo
 |---|---|---|
 | 1. Constitution | [constitution.md](constitution.md) | Draft |
 | 2. Specify | [features/](features/) (one `spec.md` per feature) | Draft |
-| 3. Clarify | [clarifications.md](clarifications.md) | **Waiting for you** |
-| 4. Plan | `features/NNN-*/plan.md` | Not started |
-| 5. Tasks | `features/NNN-*/tasks.md` | Not started |
+| 3. Clarify | [clarifications.md](clarifications.md) | Main questions answered |
+| 4. Plan | [releases/r1/](releases/r1/plan.md) | **Waiting for approval** |
+| 5. Tasks | `releases/r1/tasks.md` | Not started |
 | 6. Implement | Code and tests | Not started |
 | 7. Validate | Results checked against each spec | Not started |
 
@@ -30,8 +31,8 @@ A feature moves to Plan only when its open questions are answered and you have a
 ## Conventions
 
 - Requirement IDs look like `POS-04`. They are never reused or renumbered.
-- Every requirement carries a release tag: `[R1]`, `[R2]` or `[R3]`. See the [roadmap](roadmap.md).
-- Specs say what the product does and why. Technology choices belong in `plan.md`.
+- Every requirement carries a release tag: `[R1]`, `[R2]`, `[R3]` or `[Withdrawn]`. See the [roadmap](roadmap.md).
+- Specs say what the product does and why. Technology choices belong in the release plan.
 - If behaviour changes, change the spec first, then the code.
 
 ## Features
@@ -54,7 +55,7 @@ A feature moves to Plan only when its open questions are answered and you have a
 | 014 | [Reports and dashboards](features/014-reports-and-dashboards/spec.md) | RPT |
 | 015 | [Multi-branch and warehouse](features/015-multi-branch/spec.md) | BRN |
 | 016 | [WhatsApp and SMS](features/016-messaging/spec.md) | MSG |
-| 017 | [Offline use, backup and data import](features/017-offline-backup-import/spec.md) | SYN |
-| 018 | [Mobile companion app](features/018-mobile-app/spec.md) | MOB |
+| 017 | [Data safety and import](features/017-data-safety-and-import/spec.md) | SYN |
+| 018 | [Mobile use](features/018-mobile-app/spec.md) | MOB |
 | 019 | [Online store and digital catalogue](features/019-online-store/spec.md) | WEB |
-| 020 | [Plans, subscription and support](features/020-plans-and-support/spec.md) | SUB |
+| 020 | [Open source, demo and customisation](features/020-open-source-and-customisation/spec.md) | OSS |

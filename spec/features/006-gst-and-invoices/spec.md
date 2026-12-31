@@ -24,7 +24,7 @@ Tax rules must be confirmed by a chartered accountant. See [clarifications](../.
 - **TAX-03** [R1] Support tax-inclusive and tax-exclusive prices in one bill.
 - **TAX-04** [R1] Support exempt, nil-rated and non-GST items, and cess where configured.
 - **TAX-05** [R1] Issue a tax invoice, bill of supply or plain bill according to registration type and items.
-- **TAX-06** [R1] Number documents consecutively by series and financial year. Numbers are unique per counter, even offline.
+- **TAX-06** [R1] Number documents consecutively by series and financial year. No number is ever used twice.
 - **TAX-07** [R1] Validate GSTIN format and check digit for business customers and suppliers.
 - **TAX-08** [R1] Print the HSN code, taxable value and tax split where required.
 - **TAX-09** [R1] Print on 58 mm and 80 mm thermal paper, A4 and A5.
@@ -33,7 +33,7 @@ Tax rules must be confirmed by a chartered accountant. See [clarifications](../.
 - **TAX-12** [R1] Report GST by rate, HSN, business/consumer sale, purchase and credit note.
 - **TAX-13** [R1] Apply one written rounding rule to line, tax and total.
 - **TAX-14** [R2] Export data in the layout needed for GSTR-1 and GSTR-3B preparation.
-- **TAX-15** [R2] Create an e-invoice (IRN and signed QR) through an authorised provider, queued when offline.
+- **TAX-15** [R2] Create an e-invoice (IRN and signed QR) through an authorised provider, queued when that service is unavailable.
 - **TAX-16** [R2] Create an e-way bill from an invoice or transfer.
 - **TAX-17** [R2] Print a payment QR and bill barcode on documents.
 - **TAX-18** [R2] Design custom invoice layouts.
@@ -42,7 +42,7 @@ Tax rules must be confirmed by a chartered accountant. See [clarifications](../.
 
 - One bill mixes several rates, exempt items and a bill-level discount.
 - An unregistered customer from another state buys at the counter.
-- The financial year changes while the shop is open, or while a counter is offline.
+- The financial year changes while the shop is open, or while a bill is on hold.
 - The PC clock is wrong.
 
 ## Key entities
@@ -53,4 +53,4 @@ Tax rate, Tax rule, Document series, Invoice, Bill of supply, Credit note, Print
 
 - **SC-1** An accountant-approved set of at least 50 sample bills calculates correctly to the paisa.
 - **SC-2** Monthly GST totals always equal the sum of the documents.
-- **SC-3** Two offline counters never issue the same invoice number.
+- **SC-3** Many counters billing at once never issue the same number or leave an unexplained gap.

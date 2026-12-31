@@ -31,7 +31,7 @@ The row-by-row list is in [feature-matrix.csv](feature-matrix.csv). It contains 
 | Reports | Sales, stock, purchase, profit, tax, outstanding, fast and slow items, Excel and PDF export | V, F, M, P | 014 |
 | Multi-branch | Branches, outlets, counters, warehouse, stock requests, transfers with receipt check, branch comparison, internal tickets | V, M | 015 |
 | Messaging | Bills, reminders, offers and greetings by WhatsApp and SMS | V, F, P | 016 |
-| Data safety | Offline use, automatic backup to Google Drive, restore, deleted-record review, migration and Excel import | V, F, M, H | 017 |
+| Data safety | Offline use (not matched: we are online only), automatic backup to Google Drive, restore, deleted-record review, migration and Excel import | V, F, M, H | 017 |
 | Mobile | QR pairing, live reports, phone billing with camera scan, printing on the shop PC | F, V, P | 018 |
 | Online | Product and stock sync to a web store, online orders into billing, product catalogue maker | V, F, P | 019 |
 | Commercial | Plans, online payment, referral discount, tutorials, downloads, support tickets | S, H, M | 020 |

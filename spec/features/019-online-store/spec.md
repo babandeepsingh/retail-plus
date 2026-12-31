@@ -27,7 +27,7 @@ Descriptions are written by people. AI text and AR try-on are out of scope.
 
 ## Edge cases
 
-- The shop is offline when an order arrives.
+- The shop has no connection when an order arrives.
 - The last unit is sold at the counter while someone is paying online.
 - The price changes between cart and payment.
 
@@ -37,5 +37,5 @@ Catalogue, Online listing, Online order, Delivery zone, Stock reservation
 
 ## Success criteria
 
-- **SC-1** With the shop online, stock changes appear in the store within 1 minute.
+- **SC-1** Stock changes appear in the store within 1 minute.
 - **SC-2** Fewer than 1 in 200 online orders is rejected because the item was already sold.

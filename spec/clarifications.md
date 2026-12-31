@@ -1,28 +1,33 @@
 # Clarifications
 
-Decisions that are yours to make. Each has a recommendation, and the specs are drafted as if it were accepted. If you choose differently, the listed specs change.
+## Decided
 
-## Needed before planning
+| ID | Question | Decision (2026-12-31) |
+|---|---|---|
+| Scope | AI features | None for now |
+| C-01 | Where does it run? | In the browser, online only. Next.js and Postgres. |
+| C-02 | First shop type | Grocery and general store |
+| C-03 | Business model | Free and open source under AGPL-3.0. Paid customisation on request by email. |
+| C-04 | R1 scope | Accepted |
+| C-05 | Several PCs in one shop | Yes, from R1. Online-only makes this possible without extra work for the user. |
+| C-12 | Product name | Retail Plus for now |
+| C-13 | Hosting model | One public demo. Each customer gets a separate deployment, address and database. |
+| C-14 | Demo access | Sign-in required, no public sign-up. Visitors cannot add or change data. |
 
-| ID | Question | Recommendation | Affects |
+## Still open
+
+Work proceeds on the recommendation unless you say otherwise.
+
+| ID | Question | Recommendation | Needed by |
 |---|---|---|---|
-| C-01 | Where does the software run? | An app that works offline on the shop's PC and syncs to the cloud. This keeps Retail Daddy's main strength while making phone, backup and branches easier later. The alternatives are a browser-only product (cheaper, weaker offline) or Windows-only (closest copy, harder to extend). | 003, 015, 017, 018 |
-| C-02 | Which shop type comes first? | Grocery and general store. It exercises speed, barcodes, loose items and credit. Garments would move variants up; pharmacy would move batch and expiry into R1. | 002, 003, 007 |
-| C-03 | Is this for sale to other shops, or for your own? If for sale, how is it priced? | For sale, on a monthly or yearly subscription with a free trial. If it is for your own shop, drop most of 020. | 020 |
-| C-04 | Is the R1 scope right? | Accept the [roadmap](roadmap.md) as written. | All |
-
-## Needed before the feature concerned
-
-| ID | Question | Recommendation | Affects |
-|---|---|---|---|
-| C-05 | Can several PCs bill in one shop in R1? | One billing PC in R1, several in R2 | 003, 017 |
-| C-06 | Which languages? | English in R1. Text is kept translatable, with Hindi and one regional language in R2. | All screens |
-| C-07 | Are e-invoice and e-way bill needed? | R2, unless pilot customers are above the turnover limit | 006 |
-| C-08 | Is selling below zero stock allowed? | Allowed with a warning by default. The owner can block it. | 003, 007 |
-| C-09 | How is stock valued? | Weighted average cost | 007, 012, 014 |
-| C-10 | Which WhatsApp and SMS providers? | Opening WhatsApp with a ready message in R1, an official provider in R2 | 016 |
-| C-11 | Is confirmed UPI payment needed? | Show an exact-amount QR and let the cashier confirm in R1. Automatic confirmation through a payment gateway in R2. | 004 |
-| C-12 | What is the product name? | Choose an original name and check trademarks before launch | 020 |
+| C-06 | Languages | English first, with text kept translatable | R2 |
+| C-07 | E-invoice and e-way bill | R2, unless a pilot shop needs them by law | R2 |
+| C-08 | Selling below zero stock | Allowed with a warning. The owner can block it. | R1 plan |
+| C-09 | Stock valuation | Weighted average cost | R1 plan |
+| C-10 | WhatsApp and SMS providers | Open WhatsApp with a ready message in R1, choose a provider in R2 | R2 |
+| C-11 | UPI confirmation | Cashier confirms in R1, payment gateway in R2 | R2 |
+| C-15 | Customisation email address | Hidden until provided | Any time |
+| C-16 | Outside code contributions | Ask contributors to sign an agreement if you ever want to sell a private version, because AGPL then needs every author's consent | First outside contribution |
 
 ## Needs a tax professional
 
@@ -34,9 +39,3 @@ A chartered accountant should confirm these before R1 ships. They come from gene
 - Invoice numbering rules, including length and the yearly reset
 - Rules for composition dealers, who issue a bill of supply
 - How long records must be kept
-
-## Decision log
-
-| Date | ID | Decision |
-|---|---|---|
-| 2026-12-31 | Scope | No AI features for now (owner's instruction) |

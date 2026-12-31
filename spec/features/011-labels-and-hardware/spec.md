@@ -2,10 +2,12 @@
 
 **Status:** Draft | **Prefix:** LBL | **Depends on:** 002, 003
 
+The app runs in a browser, so printing uses the browser's print dialog unless the PC is set up for silent printing. Direct device control depends on the browser.
+
 ## User stories
 
 ### Story 1: Plug in and bill (P1)
-1. **Given** a USB scanner and an 80 mm printer, **When** I select the printer and press Test, **Then** a sample bill prints and scanned codes enter the billing screen.
+1. **Given** a USB scanner and an 80 mm printer, **When** I choose 80 mm paper and press Test, **Then** a sample bill prints and scanned codes enter the billing screen.
 
 ### Story 2: Label new stock (P1)
 1. **Given** a purchase of 24 units, **When** I print labels, **Then** 24 labels print with name, price, MRP and a barcode that scans.
@@ -17,8 +19,8 @@
 
 - **LBL-01** [R1] Work with keyboard-type USB and Bluetooth barcode scanners.
 - **LBL-02** [R1] Print to 58 mm and 80 mm thermal printers and to normal A4/A5 printers.
-- **LBL-03** [R1] Choose printers per counter and document, with silent printing as an option.
-- **LBL-04** [R1] Open a cash drawer through the printer, and log openings without a sale.
+- **LBL-03** [R1] Remember the paper size per counter and document, and document how to set up silent printing.
+- **LBL-04** [R2] Open a cash drawer through the printer, and log openings without a sale.
 - **LBL-05** [R1] Print barcode labels on common roll and A4 sheet sizes, with preview and quantity.
 - **LBL-06** [R1] Support Code 128 and EAN-13.
 - **LBL-07** [R1] Provide ready label layouts with name, price, MRP, code and shop name.

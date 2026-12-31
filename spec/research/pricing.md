@@ -61,11 +61,6 @@ Monthly subscriptions renew automatically through Razorpay and are non-refundabl
 | WhatsApp and SMS are not in Silver (headline rows) | 48 detailed WhatsApp and SMS rows are ticked for Silver |
 | 649 features | 16 are placeholders titled "New feature", and many others are small variations of one another |
 
-## Lessons for our pricing
+## What this means for us
 
-These are recommendations. Your decision is recorded as C-03 in [clarifications.md](../clarifications.md).
-
-- Publish one honest price, including GST, extra counters and support.
-- Lifetime pricing pays back in about 13 months for the buyer, but leaves the seller funding support, cloud storage and tax-law updates indefinitely.
-- Put UPI in every plan. It is basic to an Indian counter, and Retail Daddy's Silver plan leaves it out.
-- Offer a real free trial, which their home page promises but their pricing pages do not show.
+Retail Plus is free and open source (decision C-03), so it has no plans. UPI, unlimited counters and every other feature are included. Customers pay only for their own hosting and any customisation they request.

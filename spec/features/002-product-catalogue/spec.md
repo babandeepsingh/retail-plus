@@ -1,6 +1,6 @@
 # 002 Product catalogue
 
-**Status:** Draft | **Prefix:** CAT | **Depends on:** 001 | **Open question:** C-02
+**Status:** Draft | **Prefix:** CAT | **Depends on:** 001
 
 ## User stories
 
@@ -53,5 +53,5 @@ Item, Variant, Category, Brand, Unit, Unit conversion, Barcode, Price, Combo com
 
 ## Success criteria
 
-- **SC-1** Search returns results within 200 ms with 100,000 items on the reference PC.
+- **SC-1** Search returns results within 500 ms with 20,000 items over a normal broadband connection.
 - **SC-2** An import of 10,000 rows completes within 2 minutes.

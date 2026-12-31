@@ -23,15 +23,15 @@ As an owner, I give each person a role so that cashiers cannot change prices or 
 
 - **SET-01** [R1] Store business name, logo, address, state, phone, email, GSTIN, registration type (regular, composition, unregistered) and bank details.
 - **SET-02** [R1] Apply changed business details to new documents only. Issued documents keep their original details.
-- **SET-03** [R1] Create every record under a business, location and counter.
-- **SET-04** [R1] Provide starter roles: owner, manager, cashier, purchase and stock.
+- **SET-03** [R1] Record the location and counter on every transaction.
+- **SET-04** [R1] Provide starter roles: owner, manager, cashier, purchase, stock and read-only viewer.
 - **SET-05** [R1] Let the owner set view, create, edit, cancel, approve and export permission by module.
 - **SET-06** [R1] Control these separately: price change, discount limit, bill edit and cancellation, returns, stock adjustment, cost and profit view.
 - **SET-07** [R1] Support manager approval on the cashier's screen, recording both people.
 - **SET-08** [R1] Lock the screen after a set idle time, and allow quick user switching by PIN.
 - **SET-09** [R1] Keep an activity log that no user can edit, covering sign-ins, sensitive actions and before/after values.
 - **SET-10** [R1] Limit repeated failed sign-ins and store credentials securely.
-- **SET-11** [R2] Manage more than one business under one owner, with separate books.
+- **SET-11** [Withdrawn] Several businesses in one copy. Each business has its own deployment.
 - **SET-12** [R2] Show registered devices, and let the owner approve or remove one.
 - **SET-13** [R2] Set reminders with a date and time, and keep a contact directory with private contacts.
 - **SET-14** [R3] Allow sign-in by QR code for staff devices.
@@ -39,7 +39,7 @@ As an owner, I give each person a role so that cashiers cannot change prices or 
 ## Edge cases
 
 - The last active owner cannot be removed or demoted.
-- An owner who forgets their password while offline needs a safe recovery route.
+- An owner who forgets their password needs a safe recovery route, even if email is not configured.
 - A shop that moves from composition to regular registration mid-year keeps its old documents unchanged.
 
 ## Key entities

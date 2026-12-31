@@ -20,7 +20,7 @@ In India, bulk SMS needs registered senders and templates, and business WhatsApp
 - **MSG-04** [R2] Manage templates with fields such as name, amount and due date.
 - **MSG-05** [R2] Send offers and greetings only to customers who agreed.
 - **MSG-06** [R2] Let customers opt out, and apply it at once.
-- **MSG-07** [R2] Queue messages while offline, and drop those that are no longer true, such as a paid reminder.
+- **MSG-07** [R2] Queue messages when the provider is unavailable, and drop those that are no longer true, such as a paid reminder.
 - **MSG-08** [R2] Show sent, delivered and failed status, and cost.
 - **MSG-09** [R2] Set quiet hours and a monthly spending limit.
 - **MSG-10** [R2] Share product details and catalogues.

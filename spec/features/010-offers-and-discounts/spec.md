@@ -30,7 +30,7 @@ Manual discounts are part of 003. This feature covers automatic ones.
 ## Edge cases
 
 - An item is removed after a free item was given.
-- One coupon is used on two offline counters.
+- One coupon is used on two counters at the same moment.
 - A buy X get Y offer covers items with different tax rates.
 
 ## Key entities
