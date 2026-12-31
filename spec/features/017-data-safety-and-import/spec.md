@@ -20,9 +20,9 @@ The product is online only (decision C-01). This feature makes a lost connection
 
 - **SYN-01** [Withdrawn] Offline operation of every R1 feature. Replaced by SYN-16 after decision C-01.
 - **SYN-02** [R1] Show clearly when the connection is lost and when it returns.
-- **SYN-03** [R1] Back up automatically every day to private storage, and on demand as a download for the owner.
+- **SYN-03** [R1] Let the owner download a backup on demand. Copies used by a real shop also back up automatically every day to private storage. The demo does not.
 - **SYN-04** [R1] Encrypt backups and all data sent over the network.
-- **SYN-05** [R1] Test each backup, and warn the owner if none has succeeded for 3 days.
+- **SYN-05** [R1] Test each backup, and where daily backup is on, warn the owner if none has succeeded for 3 days.
 - **SYN-06** [R1] Provide a documented and tested way to restore a backup into a new database.
 - **SYN-07** [R1] Import opening stock, items, customers, suppliers and balances from templates, with checking before saving.
 - **SYN-08** [R1] Export all business data to Excel or CSV at any time.

@@ -68,5 +68,5 @@ If any step fails, none are kept, and the number is not used. Two counters selli
 | No repeated invoice number | Unique series, financial year and number |
 | One barcode, one item | Unique barcode |
 | History cannot be changed | App login may only add to and read `stock_movement`, `payment`, `party_entry` and `audit_entry` |
-| Stock figure is right | A daily check compares `stock_balance` with the sum of movements |
+| Stock figure is right | A check, run on demand, compares `stock_balance` with the sum of movements |
 | Returns never exceed sales | Bill lines are locked and checked inside the return transaction |

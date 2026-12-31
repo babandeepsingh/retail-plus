@@ -51,7 +51,7 @@ Exact versions are pinned when the project is created.
 | `SOURCE_URL` | Source of the running version (AGPL) | No |
 | `DEMO_MODE` | Shows the demo banner and allows reset | No |
 | `CONTACT_EMAIL` | Customisation contact. Hidden when empty. | No |
-| `CRON_SECRET`, `BACKUP_*` | Daily backup | Yes |
+| `CRON_SECRET`, `BACKUP_*` | Automatic daily backup. Only for copies used by a real shop, not the demo. | Yes |
 
 The repository is public, so no username or password is ever written in the code.
 
@@ -76,7 +76,9 @@ Each step ends with something working on the demo.
 | 4 | Purchases, suppliers and returns | 005, 008 |
 | 5 | Customer credit, expenses, WhatsApp link | 009, 012, 016 |
 | 6 | Labels, reports, GST report, export | 011, 014, 006 |
-| 7 | Backup, restore test, performance test, install guide | 017, 020 |
+| 7 | Backup download, restore test, performance test, install guide | 017, 020 |
+
+The demo has no scheduled jobs. Automatic daily backup is added before the first real shop goes live, because that shop's data cannot be recreated.
 
 ## Limits and risks
 
