@@ -11,7 +11,8 @@ One Next.js application and one Postgres database per deployment. A customer cop
 | App | Next.js 16, React 19, TypeScript | Owner's choice. Screens and server code in one project. |
 | Database | Postgres 17 or newer, on Neon for our copies | Owner's choice. Works on any Postgres, so self-hosters are not tied to Neon. |
 | Database access | Drizzle ORM with the standard `pg` driver | Typed SQL and reviewable migrations. Saving a bill needs a real multi-step transaction. |
-| Sign-in | Better Auth, stored in the same database | Open source, no outside account needed per customer |
+| Sign-in | Fixed username and password from the deployment settings, with a signed cookie | Owner's choice (C-17). No accounts, no sign-up, nothing for a stranger to fill. |
+| API | Next.js route handlers under `/api` in the same project | One backend, no separate service. Vercel runs these as functions automatically. They also run on any Node.js server. |
 | Input checking | Zod, on the server for every action | One definition for form and server |
 | Screens | Tailwind CSS and shadcn/ui | Accessible components we own and can restyle |
 | Tests | Vitest for calculations, real Postgres for transactions, Playwright for the counter | Money and stock errors come from the database layer, so it is not mocked |
@@ -23,8 +24,8 @@ Exact versions are pinned when the project is created.
 
 1. **Saving a bill.** One database transaction assigns the number, writes the bill, payments and stock movements, and updates balances. All succeed or none do.
 2. **Safe retries (SYN-11).** The browser creates a unique key per bill. The database refuses a second bill with that key and returns the first.
-3. **Fast scanning.** The billing screen loads a compact item list when it opens and refreshes it in the background, so a scan needs no server trip. The server rechecks prices, tax and permissions on save, and tells the cashier if anything changed.
-4. **Access.** Every server action goes through one check for sign-in and permission. Hiding a button is only cosmetic. An automated test calls each action signed out and as a viewer.
+3. **Fast scanning.** The billing screen loads a compact item list when it opens and refreshes it in the background, so a scan needs no server trip. The server rechecks prices and tax on save, and tells the cashier if anything changed.
+4. **Access.** Every API request goes through one check: signed in, and not read-only if it changes data. The check runs before any database query. An automated test calls every API signed out and as the viewer. Repeated wrong passwords are slowed down.
 5. **History cannot be edited.** The app's database login has no right to update or delete stock movements, payments or audit entries.
 6. **Printing.** Thermal and A4 bills are web pages with print styles. PDF comes from the browser's print dialog in R1.
 7. **Rounding.** Calculate tax per line to the paisa, then round the bill total to the rupee with a visible round-off line. The accountant must confirm this.
@@ -32,8 +33,8 @@ Exact versions are pinned when the project is created.
 ## Demo
 
 - Public home and sign-in pages. Everything else needs sign-in.
-- No sign-up. The owner account comes from setup.
-- One read-only viewer account. The operator decides whether to publish its password.
+- No sign-up and no user table. The owner login is known only to the operator.
+- An optional read-only login, for showing the demo to someone.
 - Invented grocery data, a visible "Demo" banner, and a manual reset command.
 - Search engines are told not to index it.
 
@@ -43,21 +44,23 @@ Exact versions are pinned when the project is created.
 |---|---|:---:|
 | `DATABASE_URL` | Everyday database login with limited rights | Yes |
 | `DATABASE_ADMIN_URL` | Migrations and setup only | Yes |
-| `AUTH_SECRET` | Signs sessions. Different for every copy. | Yes |
+| `OWNER_USERNAME`, `OWNER_PASSWORD_HASH` | The full-access login. The password itself is not stored. | Yes |
+| `VIEWER_USERNAME`, `VIEWER_PASSWORD_HASH` | Read-only login. Off when empty. | Yes |
+| `AUTH_SECRET` | Signs the login cookie. Different for every copy. | Yes |
 | `APP_URL` | Address of this copy | No |
 | `SOURCE_URL` | Source of the running version (AGPL) | No |
 | `DEMO_MODE` | Shows the demo banner and allows reset | No |
 | `CONTACT_EMAIL` | Customisation contact. Hidden when empty. | No |
 | `CRON_SECRET`, `BACKUP_*` | Daily backup | Yes |
 
-The first owner's email and one-time password are given to the setup command, not stored as settings.
+The repository is public, so no username or password is ever written in the code.
 
 ## New customer copy
 
 1. Create a Neon project in Singapore.
 2. Create a Vercel project from the repository and fill in the settings.
-3. Run migrations and the setup command.
-4. Deploy, connect the customer's domain, sign in and change the password.
+3. Run migrations.
+4. Deploy, connect the customer's domain, sign in and enter the shop's details.
 
 Customer-specific code lives in a separate repository or branch. Its `SOURCE_URL` must point to source that the customer's users can obtain.
 
@@ -67,7 +70,7 @@ Each step ends with something working on the demo.
 
 | Step | Result | Specs |
 |---|---|---|
-| 1 | Sign-in, roles, shop settings, audit log, demo live | 001, 020 |
+| 1 | Fixed login, shop settings, activity log, demo live | 001, 020 |
 | 2 | Products, units, tax rates, import, bulk edit | 002, 006 |
 | 3 | **Billing, payments, till, stock and printing** | 003, 004, 006, 007 |
 | 4 | Purchases, suppliers and returns | 005, 008 |
@@ -79,6 +82,7 @@ Each step ends with something working on the demo.
 
 | Risk | Response |
 |---|---|
+| Everyone shares one login, so the activity log cannot tell staff apart | Accepted in C-17. Fine for a demo or owner-run shop. Staff accounts come in R2. |
 | No internet means no billing | Accepted in C-01. Recommend a phone hotspot as a spare connection. |
 | Neon's free plan sleeps after 5 idle minutes | The first request after a pause is slower. Fine for a demo. |
 | Free Neon keeps 6 hours of history and 1 GB per project | Daily backup must work before a real shop starts |

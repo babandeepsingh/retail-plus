@@ -27,5 +27,6 @@ Principles every feature, plan and line of code must respect. Changing one needs
 
 ## Change log
 
+- 2026-12-31: R1 has fixed logins only, so user-level checks under principle 5 start in R2 (C-17)
 - 2026-12-31: online only (1), one copy per business (8), open source (13) and sign-in by default (14), after the owner's decisions
 - 2026-12-31: first draft

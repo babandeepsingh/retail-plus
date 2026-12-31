@@ -9,7 +9,7 @@ Retail Plus is free, open-source software under AGPL-3.0. There are no paid plan
 ### Story 1: Look at the demo safely (P1)
 1. **Given** a visitor who is not signed in, **When** they open any page except the public home and sign-in pages, **Then** they are sent to sign in. The same applies to direct requests to the server.
 2. **Given** the read-only demo account, **When** its user tries to add, edit or delete anything, **Then** the server refuses.
-3. **Given** the public demo, **When** a visitor looks for sign-up, **Then** there is none. Only the owner creates accounts.
+3. **Given** the public demo, **When** a visitor looks for sign-up, **Then** there is none. The only logins are the fixed ones in the deployment's settings.
 
 ### Story 2: Set up a copy for a customer (P1)
 1. **Given** a new customer, **When** the operator creates a database, fills in the environment settings and deploys, **Then** the customer has their own address, database and owner login, with no code change.
@@ -22,8 +22,8 @@ Retail Plus is free, open-source software under AGPL-3.0. There are no paid plan
 
 - **OSS-01** [R1] Include every feature in every copy, without plans or licence keys.
 - **OSS-02** [R1] Require sign-in for all business pages and data, checked on the server.
-- **OSS-03** [R1] Disable public sign-up. Create the first owner during setup, and let the owner add users.
-- **OSS-04** [R1] Provide a read-only role that can view but never change data.
+- **OSS-03** [R1] Offer no sign-up in any form. No visitor can create an account or store data.
+- **OSS-04** [R1] Provide an optional fixed read-only login that can view but never change data. It is off unless configured.
 - **OSS-05** [R1] Configure each copy entirely through environment settings and the setup screen.
 - **OSS-06** [R1] Give each customer a separate deployment and a separate database.
 - **OSS-07** [R1] Label the demo clearly, use invented data only, and let the operator reset it.

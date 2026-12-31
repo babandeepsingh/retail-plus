@@ -15,7 +15,7 @@
 | Area | Tables |
 |---|---|
 | Setup | `business`, `location`, `counter`, `setting` |
-| Access | `user`, `session`, `account`, `role`, `role_permission`, `audit_entry` |
+| Access | `audit_entry`, `login_throttle`. No user tables in R1. |
 | Catalogue | `item`, `item_barcode`, `category`, `brand`, `unit`, `price_history` |
 | Tax and numbering | `tax_rate`, `tax_rate_version`, `document_series` |
 | Sales | `bill`, `bill_line`, `held_bill`, `estimate`, `estimate_line`, `sales_return`, `sales_return_line` |
@@ -56,7 +56,7 @@ Stock is 10. The customer pays ₹60 by UPI. One transaction does all of this:
 | 3 | `payment` | Add ₹60 by UPI, linked to the open shift |
 | 4 | `stock_movement` | Add -2, linked to the bill |
 | 5 | `stock_balance` | Change 10 to 8 |
-| 6 | `audit_entry` | Record who and when |
+| 6 | `audit_entry` | Record which login and when |
 
 If any step fails, none are kept, and the number is not used. Two counters selling the same item wait for each other for a moment at step 5, so neither sale is lost.
 

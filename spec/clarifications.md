@@ -12,6 +12,7 @@
 | C-05 | Several PCs in one shop | Yes, from R1. Online-only makes this possible without extra work for the user. |
 | C-12 | Product name | Retail Plus for now |
 | C-13 | Hosting model | One public demo. Each customer gets a separate deployment, address and database. |
+| C-17 | Accounts in R1 | None. One fixed owner login, plus an optional read-only login, kept in deployment settings. Staff accounts and roles move to R2. |
 | C-14 | Demo access | Sign-in required, no public sign-up. Visitors cannot add or change data. |
 
 ## Still open
